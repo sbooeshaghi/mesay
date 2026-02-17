@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mesay"
+version = "0.1.0"
+description = "Local voice-clone TTS CLI/library for MLX Qwen models"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Sina Booeshaghi" }]
+dependencies = [
+  "huggingface-hub>=0.30.0",
+]
+
+[project.scripts]
+mesay = "mesay.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mesay"]
+
