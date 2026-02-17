@@ -33,6 +33,7 @@ Scripts are language-specific and similar in length.
 ## Installation (uv + venv)
 
 ```bash
+git clone https://github.com/sbooeshaghi/mesay.git
 cd mesay
 uv venv .venv
 source .venv/bin/activate
@@ -48,6 +49,22 @@ export MESAY_HOME=/absolute/path/to/mesay_data
 If unset, default is `~/.mesay`.
 
 ## Quickstart
+
+### 0) Install and activate (uv)
+
+```bash
+git clone https://github.com/sbooeshaghi/mesay.git
+cd mesay
+uv venv .venv
+source .venv/bin/activate
+uv pip install -e .
+```
+
+Quick check:
+
+```bash
+uv run mesay --help
+```
 
 ### 1) Download/check model prerequisites
 
